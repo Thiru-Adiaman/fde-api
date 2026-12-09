@@ -7,12 +7,10 @@ response = requests.get(url)
 
 print("Status:", response.status_code)
 
-data = response.json()
-
-
 if response.status_code == 200:
+    data = response.json()
     login = data.get("login")
-    public_repos = str(data.get("public_repos"))
+    public_repos = data.get("public_repos")
     print("current user login", login)
     print("public repos", public_repos)
     expected_login = input("Enter the expected login: ")
