@@ -1,5 +1,4 @@
 import requests
-import json
 
 url = input("Enter the URL to check: ")
 
