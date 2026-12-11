@@ -1,5 +1,3 @@
-lst_valid_extensions = ["gif", "jpg", "jpeg", "png", "pdf", "txt", "zip"]
-
 dict_ext_type = {
     "gif": "image/gif",
     "jpg": "image/jpeg",
@@ -15,7 +13,7 @@ if "." not in filename:
     print("application/octet-stream")
 else:
     file_extension = filename.split(".")[-1]
-    if file_extension in lst_valid_extensions:
+    if file_extension in dict_ext_type:
         print((dict_ext_type[file_extension]))
     else:
         print("application/octet-stream")
