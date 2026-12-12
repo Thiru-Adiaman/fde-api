@@ -1,2 +1,5 @@
 .DS_Store
 temp.json
+__pycache__/
+.venv/
+.pytest_cache/
