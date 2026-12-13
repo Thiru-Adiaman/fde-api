@@ -1,3 +1,5 @@
+[![CI](https://github.com/Thiru-Adiaman/fde-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Thiru-Adiaman/fde-api/actions/workflows/ci.yml)
+
 # FastAPI Starter Project
 
 A foundational FastAPI web service featuring a root route, a `/health` check endpoint, and automated unit testing.
@@ -31,9 +33,4 @@ To run using docker, in terminal use the below command:
 docker run --rm -p 8000:8000 fde-api
 ```
 
-Note: If built and run by docker, the tests run automatically in github action whenever there is a commit and push.
-
-
-
-
-
+Note: Tests run automatically in GitHub Actions on every push to main.
