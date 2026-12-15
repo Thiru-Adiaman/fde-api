@@ -9,6 +9,9 @@ def main():
 
 def is_valid(plate):
     valid = True
+    if len(plate) < 2:
+        return False
+    
     #if any special characters then plate is false
     if (" " in plate) or any(char in string.punctuation for char in plate):
         valid = False
