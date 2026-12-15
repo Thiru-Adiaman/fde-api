@@ -35,10 +35,11 @@ def is_valid(plate):
                                 first_digit = False
                     
                     
-            else:
-                #all conditions are met, 
-                return True       
-            return True
+            if plate[len(plate)-1].isalpha():
+                    return False
+            else: 
+                    return True       
+            
         else:
             #first two characters are not letters, return False
             return False
