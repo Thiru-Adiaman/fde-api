@@ -5,48 +5,35 @@ def main():
     if is_valid(plate):
         print("Valid")
     else:
-        print("Invalid")
+        print("Invalid")    
 
 def is_valid(plate):
+    valid = True
+    #if any special characters then plate is false
     if (" " in plate) or any(char in string.punctuation for char in plate):
-        #plate contains spaces or punctuation, return False
-        return False
+        valid = False
+    
+    #check condition 1 which is lenght is between 2 and 6 characters
+    if not (len(plate) >=2 and len(plate) <= 6):
+        valid = False
+    #check if plate's first two characters are letters
+    if not(plate[0].isalpha() and plate[1].isalpha()):
+        valid = False
+    #check where does the first digit appear in the plate
+    first_digit_index = -1
+    for i in range(len(plate)):
+        if plate[i].isdigit():
+            first_digit_index = i
+            break
+    #if the first number is 0 then fail
+    if first_digit_index != -1 and plate[first_digit_index] == "0":
+        valid = False    
+    #from that index, if any other character is a letter then false
+    if first_digit_index != -1 :
+        for i in range(first_digit_index, len(plate)):
+            if plate[i].isalpha():
+                valid = False
+        
+    return valid        
 
-    if len(plate) >= 2 and len(plate) < 7:
-        #length is valid, continue to check other conditions
-        #check for fist two characters to be letters
-        if plate[0].isalpha() and plate[1].isalpha():
-            #first two characters are letters, continue to check other conditions
-            #check for numbers in the plate
-            if any(char.isdigit() for char in plate):
-                
-                first_digit = True
-                for i in range(2, len(plate)):
-                    
-                    if plate[i].isdigit() and first_digit:
-                        #check if the number is 0
-                        
-                        if first_digit:
-                            
-                            if plate[i] == "0":
-                                #first number is 0, return False
-                                return False
-                            else:
-                                first_digit = False
-                    elif not first_digit and plate[i].isalpha():
-                        return False
-                    
-                if plate[len(plate)-1].isalpha():
-                        return False
-                else: 
-                        return True    
-            else:
-                return True  
-            
-        else:
-            #first two characters are not letters, return False
-            return False
-    else:
-        return False
- 
 main()
