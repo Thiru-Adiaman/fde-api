@@ -23,7 +23,7 @@ def is_valid(plate):
                 first_digit = True
                 for i in range(2, len(plate)):
                     
-                    if plate[i].isdigit():
+                    if plate[i].isdigit() and first_digit:
                         #check if the number is 0
                         
                         if first_digit:
@@ -33,7 +33,8 @@ def is_valid(plate):
                                 return False
                             else:
                                 first_digit = False
-                    
+                    elif not first_digit and plate[i].isalpha():
+                        return False
                     
                 if plate[len(plate)-1].isalpha():
                         return False
