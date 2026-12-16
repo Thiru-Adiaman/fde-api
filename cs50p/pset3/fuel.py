@@ -26,13 +26,13 @@ def main():
         except ValueError:
             pass
             
-      
-    if (int(value)>=99):
+    value = round(value)  
+    if (value>=99):
         print("F")    
-    elif (int(value)<=1):
+    elif (value<=1):
         print("E")
     else:
-        print(str(round(value))+"%")
+        print(str(value)+"%")
     
 if __name__ == "__main__":
     main()
