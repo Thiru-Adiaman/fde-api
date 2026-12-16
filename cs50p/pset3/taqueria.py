@@ -20,7 +20,7 @@ def main():
          
             if menuItem.title() in menu:
                 total = total+menu[menuItem.title()]
-                print("$"+str(f"{total:.2f}"))
+                print("Total: $"+str(f"{total:.2f}"))
         except EOFError:
             break
             
