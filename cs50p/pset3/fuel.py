@@ -12,28 +12,27 @@ def main():
                 value = numerator/denominator*100
                 break
             else:
-                value = numerator/0
+                raise ValueError
                 
         except ZeroDivisionError:
             #print("zero")
-            fraction = input("Fraction: ")     
+            pass 
         except IndexError:
             #print("index")
-            fraction = input("Fraction: ")
+            pass
         except TypeError:
             #print("type")
-            fraction = input("Fraction: ")    
+            pass 
         except ValueError:
-            fraction = input("Fraction: ") 
-        else:
-            break       
+            pass
+            
       
     if (int(value)>=99):
         print("F")    
-    elif (int(value<=1)):
+    elif (int(value)<=1):
         print("E")
     else:
-        print(str(int(value))+"%")
+        print(str(round(value))+"%")
     
 if __name__ == "__main__":
     main()
