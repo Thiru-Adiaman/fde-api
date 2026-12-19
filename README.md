@@ -1,4 +1,8 @@
 [![CI](https://github.com/Thiru-Adiaman/fde-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Thiru-Adiaman/fde-api/actions/workflows/ci.yml)
+## Render Web Hosting
+Url: https://fde-api-q2be.onrender.com
+
+Note: The free tier sleeps after inactivity
 
 # FastAPI Starter Project
 
@@ -34,3 +38,5 @@ docker run --rm -p 8000:8000 fde-api
 ```
 
 Note: Tests run automatically in GitHub Actions on every push to main.
+
+
