@@ -9,7 +9,11 @@ async def root():
 
 @app.get("/echo/{text}")
 async def echo(text: str):
-    return text
+    if text == "firstMessage":
+        return "How is Ishaan?"
+    else:
+        return "Hi, this is my first publicly deployed web service!"
+
 
 
 @app.get("/health")

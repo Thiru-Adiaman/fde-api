@@ -9,6 +9,6 @@ def test_health():
     assert response.json() == {"status": "ok"}
     
 def test_echo():
-    response = client.get("/echo/hello")
+    response = client.get("/echo/firstMessage")
     assert response.status_code == 200
-    assert response.json() == "hello"
+    assert response.json() == "How is Ishaan?"
