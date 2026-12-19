@@ -9,7 +9,7 @@ async def root():
 
 @app.get("/echo/{text}")
 async def echo(text: str):
-    return {str}
+    return text
 
 
 @app.get("/health")

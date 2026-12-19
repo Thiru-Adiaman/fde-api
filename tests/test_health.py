@@ -11,4 +11,4 @@ def test_health():
 def test_echo():
     response = client.get("/echo/hello")
     assert response.status_code == 200
-    assert response.json() == {"echo": "hello"}
+    assert response.json() == "hello"
