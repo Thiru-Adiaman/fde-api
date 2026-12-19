@@ -19,4 +19,5 @@ def convert(variable_name):
                 converted_variable_name += char
         return converted_variable_name
 
-main()
+if __name__ == "__main__":
+    main()

@@ -14,4 +14,5 @@ def shorten(user_input):
             shortened_input += char
     return shortened_input
 
-main() 
+if __name__ == "__main__":
+    main()

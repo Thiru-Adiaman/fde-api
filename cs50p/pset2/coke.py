@@ -31,4 +31,5 @@ def check_coin(inserted_coin, total):
             print(f"Amount Due: {50 - total}") 
             return False
             
-main()
+if __name__ == "__main__":
+    main()

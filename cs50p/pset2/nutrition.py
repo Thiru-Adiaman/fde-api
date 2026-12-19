@@ -26,6 +26,6 @@ def main():
     if fruit in calorie_dict:
         print("Calories:", calorie_dict[fruit])
 
-main()
-
+if __name__ == "__main__":
+    main()
 

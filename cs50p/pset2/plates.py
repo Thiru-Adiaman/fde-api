@@ -39,4 +39,5 @@ def is_valid(plate):
         
     return valid        
 
-main()
+if __name__ == "__main__":
+    main()
