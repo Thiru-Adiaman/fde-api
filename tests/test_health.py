@@ -7,3 +7,8 @@ def test_health():
     response = client.get("/health")
     assert response.status_code == 200
     assert response.json() == {"status": "ok"}
+    
+def test_echo():
+    response = client.get("/echo/hello")
+    assert response.status_code == 200
+    assert response.json() == {"echo": "hello"}

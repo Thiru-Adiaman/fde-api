@@ -7,6 +7,10 @@ app = FastAPI()
 async def root():
     return {"status": "ok"}
 
+@app.get("/echo/{text}")
+async def echo(text: str):
+    return {"echo": text}
+
 
 @app.get("/health")
 async def health():
