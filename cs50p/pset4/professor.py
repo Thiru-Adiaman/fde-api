@@ -21,7 +21,7 @@ def generate_integer(level, no_of_problems):
     while displayed_problems < no_of_problems:
         displayed_problems = displayed_problems+1
         x = random.randint(down_dig_dict[level], up_dig_dict[level])
-        y = random.randint(down_dig_dict[level] up_dig_dict[level])
+        y = random.randint(down_dig_dict[level], up_dig_dict[level])
         user_try = 0
         user_error = False
         while True:
@@ -40,8 +40,14 @@ def generate_integer(level, no_of_problems):
                 else:
                     break
             except ValueError:
+                user_try = user_try+1
                 print("EEE")
-                user_error = True
+                if not user_error:
+                    wrong_answer = wrong_answer+1
+                    user_error = True
+                if user_try == 3:
+                    print("Correct Answer: "+str(x+y))
+                    break
                 pass     
     print ("Score: "+str(10-wrong_answer))
    

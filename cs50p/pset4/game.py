@@ -9,7 +9,9 @@ def guess(level):
     while not game_over:
         user_guess = input("Guess: ")
         try:
-            if int(user_guess) > level:
+            if int(user_guess) <= 0:
+                continue
+            elif int(user_guess) > level:
                 print("Too large!")
             elif int(user_guess) < level:
                 print("Too small!")

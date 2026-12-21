@@ -7,10 +7,11 @@ def main():
     #check input
     if check_input():
         text = get_input()
-        print("Output: ")
+        
         print(beautify(text))
     else:
-        print("Invalid usage")
+        sys.exit("Invalid usage")
+        
     
 def beautify(text):
     if len(sys.argv) == 1:        
@@ -30,7 +31,7 @@ def check_input():
         return True
     if len (sys.argv) != 3:
         return False
-    if sys.argv[1] != "-f":
+    if sys.argv[1] not in ["-f", "--font"]:
         return False
     if sys.argv[2] not in figlet.getFonts():
         return False
