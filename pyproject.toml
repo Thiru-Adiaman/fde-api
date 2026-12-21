@@ -10,6 +10,9 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "emoji>=2.16.0",
+    "inflect>=7.6.0",
+    "pyfiglet>=1.0.4",
     "pytest",
 ]
 
