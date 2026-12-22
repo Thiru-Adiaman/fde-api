@@ -1,5 +1,8 @@
 
 def main():
+    print(get_value())
+
+def get_value():
     
     value = 0
     #do input checks
@@ -28,11 +31,11 @@ def main():
             
     value = round(value)  
     if (value>=99):
-        print("F")    
+        return "F"
     elif (value<=1):
-        print("E")
+        return "E"
     else:
-        print(str(value)+"%")
+        return (str(value)+"%")
     
 if __name__ == "__main__":
     main()
