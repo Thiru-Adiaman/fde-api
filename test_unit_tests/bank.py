@@ -1,5 +1,5 @@
 def main():
-    greeting = input("Greeting: ").strip().lower()
+    greeting = input("Greeting: ")
     print(value(greeting))
 
 def value(greeting):
