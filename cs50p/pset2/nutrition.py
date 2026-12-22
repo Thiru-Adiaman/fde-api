@@ -21,10 +21,16 @@ calorie_dict = {
     "watermelon": 80
 }
 
+def get_calories(fruit):
+    fruit = fruit.lower()
+    if fruit in calorie_dict:
+            return f"Calories: {calorie_dict[fruit]}"
+    
+
 def main():
     fruit = input("Item: ").lower()
-    if fruit in calorie_dict:
-        print("Calories:", calorie_dict[fruit])
+    print(get_calories(fruit))
+    
 
 if __name__ == "__main__":
     main()
