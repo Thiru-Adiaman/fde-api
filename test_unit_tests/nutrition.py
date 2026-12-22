@@ -24,12 +24,13 @@ calorie_dict = {
 def get_calories(fruit):
     fruit = fruit.lower()
     if fruit in calorie_dict:
-            return f"Calories: {calorie_dict[fruit]}"
+            return calorie_dict[fruit]
     
 
 def main():
-    fruit = input("Item: ").lower()
-    print(get_calories(fruit))
+    result = get_calories(input("Item: "))
+    if result is not None:
+        print(f"Calories: {result}")
     
 
 if __name__ == "__main__":
