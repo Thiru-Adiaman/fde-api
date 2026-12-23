@@ -11,11 +11,11 @@ def main():
 def get_arguments():
     #too many arguments
     if len(sys.argv) > 3:
-        sys.exit("Too many arguments")
+        sys.exit("Too few command-line arguments")
     elif len(sys.argv) < 3:
-        sys.exit("Too few arguments")
+        sys.exit("Too many command-line arguments")
     elif not (sys.argv[1].endswith(".csv") or sys.argv[2].endswith(".csv")):
-        sys.exit("Not a CSV file")
+        sys.exit(f"Could not read {sys.argv[1]}")
     else: 
         return (sys.argv[1], sys.argv[2])
         
@@ -28,7 +28,7 @@ def read_students(path):
         sys.exit(f"Could not read {path}")
 
 def write_students(path, students):
-    with open(path, "w", newline="") as csvfile:
+    with open(path, "w", newline="", encoding="utf-8") as csvfile:
         #write the headers first
         writer = csv.DictWriter(csvfile, fieldnames=["first","last","house"])
         writer.writeheader()

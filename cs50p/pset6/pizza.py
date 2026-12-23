@@ -29,7 +29,7 @@ def convert_to_table():
                         
             except FileNotFoundError:
                 sys.exit("File does not exist")
-    return tabulate.tabulate(rows, headers="firstrow", tablefmt="pretty")
+    return tabulate.tabulate(rows, headers="firstrow", tablefmt="grid")
      
 if __name__ == "__main__":
     main()

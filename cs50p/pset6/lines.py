@@ -14,7 +14,7 @@ def read_lines_of_code():
     else:
         #check if the file is a py file
         if not sys.argv[1].endswith(".py"):
-            sys.exit("Not a Python file ")
+            sys.exit("Not a Python file")
         else:
             #check if file exists
             try:
@@ -22,7 +22,7 @@ def read_lines_of_code():
                 with open(file, "r", encoding="utf-8") as file:
                     for line in file:
                         #if not "#" in line or  not line.strip() == "":
-                        if not (line.startswith("#") or line.strip() == ""):
+                        if not (line.lstrip().startswith("#") or line.strip() == ""):
                             no_of_lines += 1
                         
             except FileNotFoundError:
