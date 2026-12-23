@@ -12,8 +12,10 @@ dependencies = [
 dev = [
     "emoji>=2.16.0",
     "inflect>=7.6.0",
+    "pillow>=13.0.0",
     "pyfiglet>=1.0.4",
     "pytest",
+    "tabulate>=0.10.0",
 ]
 
 [tool.pytest.ini_options]
