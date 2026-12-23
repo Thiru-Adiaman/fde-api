@@ -11,9 +11,9 @@ def main():
 def get_arguments():
     #too many arguments
     if len(sys.argv) > 3:
-        sys.exit("Too few command-line arguments")
-    elif len(sys.argv) < 3:
         sys.exit("Too many command-line arguments")
+    elif len(sys.argv) < 3:
+        sys.exit("Too few command-line arguments")
     elif not (sys.argv[1].endswith(".csv") or sys.argv[2].endswith(".csv")):
         sys.exit(f"Could not read {sys.argv[1]}")
     else: 

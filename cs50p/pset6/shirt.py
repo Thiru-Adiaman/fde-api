@@ -9,25 +9,22 @@ def main():
 
 
 def get_arguments():
+    if len(sys.argv) < 3:
+        sys.exit("Too few command-line arguments")
     if len(sys.argv) > 3:
         sys.exit("Too many command-line arguments")
-    elif len(sys.argv) < 3:
-        sys.exit("Too few command-line arguments")
-    elif (sys.argv[1].lower().endswith(".png") or sys.argv[1].lower().endswith(".jpg") or sys.argv[1].lower().endswith(".jpeg")):
+
+    valid = (".jpg", ".jpeg", ".png")
+    in_ext = os.path.splitext(sys.argv[1])[1].lower()
+    out_ext = os.path.splitext(sys.argv[2])[1].lower()
+
+    if in_ext not in valid:
         sys.exit("Invalid input")
-    elif (sys.argv[2].lower().endswith(".png") or sys.argv[2].lower().endswith(".jpg") or sys.argv[2].lower().endswith(".jpeg")):
+    if out_ext not in valid:
         sys.exit("Invalid output")
-    
-    elif not (
-              (sys.argv[1].lower().endswith(".jpg") and sys.argv[2].lower().endswith(".jpg")) 
-              or 
-              (sys.argv[1].endswith(".png") and sys.argv[2].endswith(".png"))
-              or
-              (sys.argv[1].endswith(".jpeg") and sys.argv[2].endswith(".jpeg"))
-              ):
+    if in_ext != out_ext:
         sys.exit("Input and output have different extensions")
-    else: 
-        return (sys.argv[1], sys.argv[2])
+    return sys.argv[1], sys.argv[2]
     
 
 
